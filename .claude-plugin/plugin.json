@@ -1,0 +1,6 @@
+{
+  "name": "modell-weiche",
+  "version": "0.3.0",
+  "description": "Einfache Fragen beantwortet Haiku, richtige Arbeit das Sitzungsmodell; die Statuszeile zeigt, wer geantwortet hat.",
+  "license": "MIT"
+}

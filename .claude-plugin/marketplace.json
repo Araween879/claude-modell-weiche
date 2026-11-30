@@ -1,0 +1,5 @@
+{
+  "name": "claude-modell-weiche",
+  "owner": { "name": "Araween879" },
+  "plugins": [{ "name": "modell-weiche", "source": "./" }]
+}
